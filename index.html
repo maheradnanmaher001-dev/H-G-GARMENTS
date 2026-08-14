@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0909" />
+  <meta name="description" content="HG&STYLE — Beauty, Style & Luxury." />
+  <title>HG&STYLE — Beauty • Style • Luxury</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <a class="logo" href="#top">HG<span>&</span>STYLE</a>
+    <nav class="desktop-nav">
+      <a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions"><button aria-label="Search" id="searchBtn">⌕</button><button aria-label="Cart" id="cartBtn">Bag <b id="cartCount">0</b></button><button class="menu" id="menuBtn" aria-label="Menu">☰</button></div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">BEAUTY • STYLE • LUXURY</p>
+        <h1>Elevate<br><em>Your</em> Everyday.</h1>
+        <p class="hero-text">Curated beauty, fragrance, jewellery, intimate essentials and styling tools — selected to make every detail feel extraordinary.</p>
+        <div class="hero-buttons"><a class="btn gold" href="#shop">Explore Collection</a><a class="text-btn" href="#categories">Discover HG&STYLE <span>→</span></a></div>
+      </div>
+      <div class="hero-stage" id="heroStage">
+        <div class="halo"></div><div class="pedestal"></div>
+        <div class="bottle" id="bottle"><div class="cap"></div><div class="bottle-label">HG<br><small>ÉCLAT</small></div></div>
+        <div class="floating f1">✦</div><div class="floating f2">◇</div><div class="floating f3">✧</div>
+        <div class="stage-note">SIGNATURE<br><span>ÉCLAT No. 01</span></div>
+      </div>
+      <div class="scroll">SCROLL <span></span></div>
+    </section>
+
+    <section class="marquee"><div>MAKEUP <i>✦</i> SKINCARE <i>✦</i> HAIRCARE <i>✦</i> FRAGRANCE <i>✦</i> JEWELLERY <i>✦</i> STYLE TOOLS <i>✦</i></div></section>
+
+    <section class="intro section" id="story">
+      <p class="eyebrow">THE HG&STYLE EDIT</p>
+      <h2>Everything you love.<br><em>Beautifully curated.</em></h2>
+      <p>From your everyday glow to statement moments, HG&STYLE brings your beauty and personal style together in one elevated destination.</p>
+    </section>
+
+    <section class="categories section" id="categories">
+      <div class="section-head"><div><p class="eyebrow">SHOP BY WORLD</p><h2>Find your <em>signature.</em></h2></div><a href="#shop" class="text-btn">View all <span>→</span></a></div>
+      <div class="cat-grid">
+        <article class="cat cat-large"><div class="cat-art makeup-art"><span>✦</span></div><div><small>01</small><h3>Makeup</h3><p>Glow, define & transform.</p></div></article>
+        <article class="cat"><div class="cat-art skin-art"></div><div><small>02</small><h3>Skincare</h3><p>Rituals for radiant skin.</p></div></article>
+        <article class="cat"><div class="cat-art hair-art"></div><div><small>03</small><h3>Haircare</h3><p>Healthy hair, styled beautifully.</p></div></article>
+        <article class="cat"><div class="cat-art jewel-art">◇</div><div><small>04</small><h3>Jewellery</h3><p>Imported-inspired statements.</p></div></article>
+        <article class="cat"><div class="cat-art perfume-art"></div><div><small>05</small><h3>Fragrance</h3><p>Scent your signature.</p></div></article>
+        <article class="cat"><div class="cat-art tool-art"></div><div><small>06</small><h3>Style Tools</h3><p>Dry. Straighten. Curl. Repeat.</p></div></article>
+        <article class="cat"><div class="cat-art intimate-art"></div><div><small>07</small><h3>Intimates</h3><p>Comfort, confidence & style.</p></div></article>
+      </div>
+    </section>
+
+    <section class="featured section" id="shop">
+      <div class="section-head"><div><p class="eyebrow">THE EDIT</p><h2>Most wanted <em>now.</em></h2></div><div class="filters"><button class="active">All</button><button>Beauty</button><button>Fragrance</button><button>Jewellery</button><button>Tools</button></div></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="statement"><div class="statement-inner"><p class="eyebrow">HG&STYLE</p><h2>Be <em>unforgettable.</em></h2><p>Luxury isn't about having more. It's about choosing what feels like you.</p><a class="btn light" href="#shop">Shop the edit</a></div></section>
+
+    <section class="newsletter section" id="contact"><div><p class="eyebrow">THE INNER CIRCLE</p><h2>Stay in the <em>know.</em></h2></div><form id="newsletter"><input type="email" placeholder="Your email address" required><button class="btn gold">Join HG&STYLE</button></form></section>
+  </main>
+
+  <footer><div class="footer-brand">HG<span>&</span>STYLE</div><p>Beauty • Style • Luxury</p><div class="footer-links"><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#story">Our Story</a><a href="#contact">Contact</a></div><small>© 2026 HG&STYLE. Demo storefront.</small></footer>
+
+  <div class="toast" id="toast">Added to bag</div>
+  <div class="search-modal" id="searchModal"><div class="search-box"><button id="closeSearch">×</button><p class="eyebrow">SEARCH HG&STYLE</p><input id="searchInput" placeholder="Try lipstick, perfume, jewellery..." autofocus></div></div>
+  <script src="src/app.js"></script>
+</body>
+</html>
